@@ -120,15 +120,15 @@
       "schedule_display": "3 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 118
+        "completed": 119
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-03T19:47:08.842987+00:00",
-      "next_run_at": "2026-11-29T12:03:00+00:00",
-      "last_run_at": "2026-11-28T12:05:45.502841+00:00",
+      "next_run_at": "2026-11-30T12:03:00+00:00",
+      "last_run_at": "2026-11-29T12:05:43.294617+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -147,8 +147,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T12:03:00+00:00",
-        "dispatched_at": "2026-11-28T12:03:35.824527+00:00",
+        "scheduled_at": "2026-11-29T12:03:00+00:00",
+        "dispatched_at": "2026-11-29T12:03:35.821813+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -176,15 +176,15 @@
       "schedule_display": "0 17 * * *",
       "repeat": {
         "times": null,
-        "completed": 118
+        "completed": 119
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-04T21:47:18.791664+00:00",
-      "next_run_at": "2026-11-29T17:00:00+00:00",
-      "last_run_at": "2026-11-28T17:00:54.714081+00:00",
+      "next_run_at": "2026-11-30T17:00:00+00:00",
+      "last_run_at": "2026-11-29T17:00:52.423748+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -200,8 +200,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T17:00:00+00:00",
-        "dispatched_at": "2026-11-28T17:00:35.819847+00:00",
+        "scheduled_at": "2026-11-29T17:00:00+00:00",
+        "dispatched_at": "2026-11-29T17:00:35.820169+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -232,15 +232,15 @@
       "schedule_display": "10 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 110
+        "completed": 111
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T18:09:28.078750+00:00",
-      "next_run_at": "2026-11-29T12:10:00+00:00",
-      "last_run_at": "2026-11-28T12:10:40.868545+00:00",
+      "next_run_at": "2026-11-30T12:10:00+00:00",
+      "last_run_at": "2026-11-29T12:10:40.783881+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -256,8 +256,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T12:10:00+00:00",
-        "dispatched_at": "2026-11-28T12:10:35.817992+00:00",
+        "scheduled_at": "2026-11-29T12:10:00+00:00",
+        "dispatched_at": "2026-11-29T12:10:35.817688+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -288,15 +288,15 @@
       "schedule_display": "15 6 * * *",
       "repeat": {
         "times": null,
-        "completed": 110
+        "completed": 111
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-11T04:06:23.764535+00:00",
-      "next_run_at": "2026-11-30T06:15:00+00:00",
-      "last_run_at": "2026-11-28T06:15:42.700762+00:00",
+      "next_run_at": "2026-12-01T06:15:00+00:00",
+      "last_run_at": "2026-11-29T06:15:43.521319+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -311,12 +311,12 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-11-29T06:15:36.968603+00:00",
-        "by": "srv1833056:709:c985f92080104750883ba1630772b95c"
+        "at": "2026-11-30T06:15:36.823532+00:00",
+        "by": "srv1833056:709:eaf4005228294c6aa4d2ec569369070a"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T06:15:00+00:00",
-        "dispatched_at": "2026-11-29T06:15:35.819074+00:00",
+        "scheduled_at": "2026-11-30T06:15:00+00:00",
+        "dispatched_at": "2026-11-30T06:15:35.820660+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -345,15 +345,15 @@
       "schedule_display": "every 30m",
       "repeat": {
         "times": null,
-        "completed": 1862
+        "completed": 1909
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-20T02:42:33.228884+00:00",
-      "next_run_at": "2026-11-29T06:16:45.150867+00:00",
-      "last_run_at": "2026-11-29T05:46:45.150867+00:00",
+      "next_run_at": "2026-11-30T06:33:44.840194+00:00",
+      "last_run_at": "2026-11-30T06:03:44.840194+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -372,9 +372,9 @@
       "workdir": null,
       "failure_deliver": "local",
       "last_dispatch": {
-        "scheduled_at": "2026-11-29T05:45:44.222328+00:00",
-        "dispatched_at": "2026-11-29T05:46:35.819508+00:00",
-        "lateness_seconds": 51.6,
+        "scheduled_at": "2026-11-30T06:02:45.017073+00:00",
+        "dispatched_at": "2026-11-30T06:03:35.818496+00:00",
+        "lateness_seconds": 50.8,
         "kind": "on_time"
       },
       "fire_claim": null
@@ -528,20 +528,20 @@
       "schedule_display": "0 11 * * *",
       "repeat": {
         "times": null,
-        "completed": 35
+        "completed": 36
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-24T19:28:04.719201+00:00",
-      "next_run_at": "2026-11-29T11:00:00+00:00",
-      "last_run_at": "2026-11-28T11:02:22.898606+00:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-11-30T11:00:00+00:00",
+      "last_run_at": "2026-11-29T11:02:34.996328+00:00",
+      "last_status": "error",
+      "last_error": "## 5 referências de hoje\n\n1. **[Lindy](https://www.lindy.ai/)**\n   - Visualmente forte porque transforma “funcionários digitais” em cenas de trabalho reconhecíveis, com ações, canais e entregas visíveis.\n   - Estudar: campo de pedido no hero; cards de rotinas recorrentes; demonstrações que mostram leitura de contexto, ação e registro final.\n   - *Aplicação Dataceler:* apresentar o atendimento de um interessado desde a primeira mensagem até a criação da tarefa para o corretor.\n\n2. **[Sierra](https://sierra.ai/)**\n   - Visualmente forte porque sustenta uma proposta enterprise com narrativa por resultado, presença multicanal e sinais concretos de confiança.\n   - Estudar: blocos de capacidades organizados por consequência comercial; logos de clientes em escala; segurança e governança integradas à proposta.\n   - *Aplicação Dataceler:* conectar WhatsApp, qualificação, distribuição e acompanhamento como uma operação única e controlada.\n   - *Ressalva:* a escala e densidade enterprise precisam ser simplificadas para o contexto de imobiliárias brasileiras.\n\n3. **[Glean](https://www.glean.com/)**\n   - Visualmente forte porque abre com uma pergunta operacional específica e revela as fontes que tornam a resposta confiável.\n   - Estudar: pergunta concreta no hero; origens de dados expostas junto da resposta; interface como evidência de contexto consolidado.\n   - *Aplicação Dataceler:* mostrar quais conversas, preferências e sinais justificaram priorizar um interessado para atendimento imediato.\n\n4. **[Clay](https://www.clay.com/)**\n   - Visualmente forte porque combina direção de arte editorial, prova social e demonstrações de sistemas sem deixar a proposta abstrata.\n   - Estudar: ilustração proprietária no hero; provas de clientes intercaladas à narrativa; métricas inseridas em cards de caso.\n   - *Aplicação Dataceler:* usar uma camada visual proprietária para humanizar a operação e reservar interfaces para provar o trabalho executado.\n   - *Ressalva:* o tom lúdico deve ser reduzido; a Dataceler precisa parecer precisa e operacional antes de parecer criativa.\n\n5. **[11x](https://www.11x.ai/)**\n   - Visualmente forte porque cria uma narrativa de agentes por canal e a ancora em cases, resultados e fluxos de receita.\n   - Estudar: hero de alto contraste; arquitetura por canais; cases distribuídos como prova durante a navegação.\n   - *Aplicação Dataceler:* organizar funcionários digitais por missão, como responder inbound, qualificar, reativar e repassar oportunidades.\n   - *Ressalva:* a estética espacial e performática é mais agressiva que a linguagem executiva desejada para a Dataceler.\n\n## O que elas têm em comum\n\n- Começam por uma tarefa ou resultado de negócio, não por tecnologia.\n- Tornam o trabalho do agente observável em telas, etapas ou canais.\n- Combinam prova social com demonstração operacional.\n- Expõem contexto, controles ou fontes para reduzir a sensação de caixa-preta.\n- Conectam autonomia digital a uma ação humana clara.\n\n## Pontos fortes em destaque\n\n- **Pedido concreto no hero, Lindy e Glean.**  \n  *Aprendizado:* a página da Dataceler deve começar por uma decisão real da operação imobiliária, não por uma definição de IA.\n\n- **Contexto que explica a decisão, Glean.**  \n  *Aprendizado:* sinais do lead, histórico e próximo passo devem ser exibidos juntos para tornar a priorização defensável.\n\n- **Operação por missões, Lindy e 11x.**  \n  *Aprendizado:* cada funcionário digital precisa ter responsabilidade, entrada, ação, limite e entrega visíveis.\n\n- **Confiança incorporada à narrativa, Sierra.**  \n  *Aprendizado:* segurança, supervisão e integração com a equipe devem aparecer durante a explicação, não apenas no rodapé.\n\n- **Interface como prova, Clay.**  \n  *Aprendizado:* usar telas reais ou simuladas para demonstrar consequência operacional, evitando uma página baseada só em promessas.\n\n## Experimento para a Dataceler\n\n**Hipótese:** um hero que pergunta **“Quais interessados estão prontos para falar com um corretor hoje?”** será mais claro do que um hero centrado em “IA para imobiliárias”.\n\nA cena deve exibir:\n- três conversas recentes;\n- sinais extraídos de intenção, empreendimento, orçamento e urgência;\n- a justificativa da prioridade;\n- o corretor designado;\n- uma tarefa criada com resumo e prazo de resposta.\n\n**CTA sugerido:** *“Veja as oportunidades que sua equipe deve atender agora.”*\n\n## Swipe File: 0 sites gravados\n\nNão gravei no Swipe File: erro: GITHUB_TOKEN_SWIPE não está configurado no ambiente desta execução. Os sites do dia estão só aqui no Telegram.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -561,13 +561,13 @@
       "attach_to_session": true,
       "failure_deliver": "local",
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T11:00:00+00:00",
-        "dispatched_at": "2026-11-28T11:00:35.819460+00:00",
+        "scheduled_at": "2026-11-29T11:00:00+00:00",
+        "dispatched_at": "2026-11-29T11:00:35.821585+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-11-29T06:15:36.969755+00:00"
+  "updated_at": "2026-11-30T06:15:36.825002+00:00"
 }
