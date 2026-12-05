@@ -120,15 +120,15 @@
       "schedule_display": "3 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 123
+        "completed": 124
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-03T19:47:08.842987+00:00",
-      "next_run_at": "2026-12-04T12:03:00+00:00",
-      "last_run_at": "2026-12-03T12:05:35.860547+00:00",
+      "next_run_at": "2026-12-05T12:03:00+00:00",
+      "last_run_at": "2026-12-04T12:05:59.197309+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -147,8 +147,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T12:03:00+00:00",
-        "dispatched_at": "2026-12-03T12:03:35.818565+00:00",
+        "scheduled_at": "2026-12-04T12:03:00+00:00",
+        "dispatched_at": "2026-12-04T12:03:35.818967+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -176,15 +176,15 @@
       "schedule_display": "0 17 * * *",
       "repeat": {
         "times": null,
-        "completed": 123
+        "completed": 124
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-04T21:47:18.791664+00:00",
-      "next_run_at": "2026-12-04T17:00:00+00:00",
-      "last_run_at": "2026-12-03T17:00:52.811670+00:00",
+      "next_run_at": "2026-12-05T17:00:00+00:00",
+      "last_run_at": "2026-12-04T17:01:35.620667+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -200,8 +200,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T17:00:00+00:00",
-        "dispatched_at": "2026-12-03T17:00:35.821427+00:00",
+        "scheduled_at": "2026-12-04T17:00:00+00:00",
+        "dispatched_at": "2026-12-04T17:00:35.825981+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -232,15 +232,15 @@
       "schedule_display": "10 12 * * *",
       "repeat": {
         "times": null,
-        "completed": 115
+        "completed": 116
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-10T18:09:28.078750+00:00",
-      "next_run_at": "2026-12-04T12:10:00+00:00",
-      "last_run_at": "2026-12-03T12:10:42.360979+00:00",
+      "next_run_at": "2026-12-05T12:10:00+00:00",
+      "last_run_at": "2026-12-04T12:10:42.679633+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -256,8 +256,8 @@
       "workdir": null,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T12:10:00+00:00",
-        "dispatched_at": "2026-12-03T12:10:35.819971+00:00",
+        "scheduled_at": "2026-12-04T12:10:00+00:00",
+        "dispatched_at": "2026-12-04T12:10:35.820400+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -288,15 +288,15 @@
       "schedule_display": "15 6 * * *",
       "repeat": {
         "times": null,
-        "completed": 115
+        "completed": 116
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-08-11T04:06:23.764535+00:00",
-      "next_run_at": "2026-12-05T06:15:00+00:00",
-      "last_run_at": "2026-12-03T06:15:42.630661+00:00",
+      "next_run_at": "2026-12-06T06:15:00+00:00",
+      "last_run_at": "2026-12-04T06:15:44.093793+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -311,12 +311,12 @@
       "enabled_toolsets": null,
       "workdir": null,
       "fire_claim": {
-        "at": "2026-12-04T06:15:37.560675+00:00",
-        "by": "srv1833056:709:04a62e24cfa04d739affad2cf2ba9d1b"
+        "at": "2026-12-05T06:15:36.856917+00:00",
+        "by": "srv1833056:709:346fda4e8cfb421a91ec984179eb1b4c"
       },
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T06:15:00+00:00",
-        "dispatched_at": "2026-12-04T06:15:35.818431+00:00",
+        "scheduled_at": "2026-12-05T06:15:00+00:00",
+        "dispatched_at": "2026-12-05T06:15:35.817621+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
@@ -345,15 +345,15 @@
       "schedule_display": "every 30m",
       "repeat": {
         "times": null,
-        "completed": 2095
+        "completed": 2141
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-20T02:42:33.228884+00:00",
-      "next_run_at": "2026-12-04T06:39:45.670924+00:00",
-      "last_run_at": "2026-12-04T06:09:45.670924+00:00",
+      "next_run_at": "2026-12-05T06:25:45.040420+00:00",
+      "last_run_at": "2026-12-05T05:55:45.040420+00:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -372,9 +372,9 @@
       "workdir": null,
       "failure_deliver": "local",
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T06:08:44.045414+00:00",
-        "dispatched_at": "2026-12-04T06:09:35.819689+00:00",
-        "lateness_seconds": 51.8,
+        "scheduled_at": "2026-12-05T05:54:44.369704+00:00",
+        "dispatched_at": "2026-12-05T05:55:35.818021+00:00",
+        "lateness_seconds": 51.4,
         "kind": "on_time"
       },
       "fire_claim": null
@@ -528,20 +528,20 @@
       "schedule_display": "0 11 * * *",
       "repeat": {
         "times": null,
-        "completed": 40
+        "completed": 41
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-24T19:28:04.719201+00:00",
-      "next_run_at": "2026-12-04T11:00:00+00:00",
-      "last_run_at": "2026-12-03T11:02:14.590740+00:00",
+      "next_run_at": "2026-12-05T11:00:00+00:00",
+      "last_run_at": "2026-12-04T11:02:26.184376+00:00",
       "last_status": "error",
-      "last_error": "## 5 referências de hoje\n\n1. **[Opus](https://www.opus.com/product)**\n   - Visualmente forte porque transforma um processo complexo em uma sequência tangível de descoberta, construção, execução e melhoria.\n   - Estudar: narrativa por estágios; capturas de produto em escala; prova de adequação a operações reguladas.\n   - *Aplicação Dataceler:* mostrar a evolução do atendimento manual até um fluxo imobiliário operando com regras, responsáveis e exceções.\n\n2. **[n8n](https://n8n.io/enterprise)**\n   - Visualmente forte porque torna visível a diferença entre automação determinística, autonomia de IA e revisão humana.\n   - Estudar: diagramas de fluxo claros; contraste entre problema operacional e mecanismo de controle; blocos de governança distribuídos na narrativa.\n   - *Aplicação Dataceler:* explicar que o funcionário digital decide dentro de limites definidos e escala ao gestor quando necessário.\n\n3. **[Artificio](https://artificio.ai/product)**\n   - Visualmente forte porque apresenta entrada, validação, agente, checkpoint humano e ação no sistema como uma única cadeia operacional.\n   - Estudar: trilha numerada de cinco passos; estados de execução; conexão entre interface, regras e auditoria.\n   - *Aplicação Dataceler:* encenar um lead que chega por WhatsApp, é qualificado, direcionado ao corretor e registrado no CRM.\n\n4. **[Apollo](https://www.apollo.io)**\n   - Visualmente forte porque organiza uma proposta ampla em três camadas fáceis de entender: dados, inteligência e execução.\n   - Estudar: telas de produto como evidência; arquitetura em camadas; transição entre contexto do cliente e ação comercial.\n   - *Aplicação Dataceler:* estruturar a página como captar sinais, priorizar oportunidades e executar o próximo contato.\n\n5. **[Profound](https://www.tryprofound.com)**\n   - Visualmente forte porque o hero começa com uma solicitação concreta e mostra o agente produzindo entregas, status e pontos de revisão.\n   - Estudar: conversa como interface de comando; estados de trabalho explícitos; entregas organizadas em lista verificável.\n   - *Ressalva:* a linguagem visual é bastante voltada a marketing; adaptar o mecanismo de execução, não a estética editorial da marca.\n   - *Aplicação Dataceler:* abrir a página com uma pergunta do gestor e responder com uma fila de leads, justificativas e ações iniciadas.\n\n## O que elas têm em comum\n\n- Mostram trabalho operacional antes de explicar tecnologia.\n- Usam a interface como prova da promessa.\n- Reduzem sistemas complexos a etapas com começo, decisão e resultado.\n- Tornam controle humano, histórico e governança visíveis.\n- Conectam a CTA a uma demonstração específica de valor.\n\n## Pontos fortes em destaque\n\n- **Cadeia completa de execução, Artificio.**  \n  *Aprendizado:* a Dataceler deve mostrar origem, decisão, responsável e registro final na mesma cena.\n\n- **Autonomia graduada, n8n.**  \n  *Aprendizado:* explicar claramente o que o funcionário digital faz sozinho e quando pede aprovação aumenta confiança.\n\n- **Arquitetura por camadas, Apollo.**  \n  *Aprendizado:* transformar a proposta em captar, entender e agir torna a oferta mais fácil de memorizar.\n\n- **Pedido com entrega visível, Profound.**  \n  *Aprendizado:* uma pergunta real do gestor no hero é mais demonstrável que uma promessa genérica de IA.\n\n- **Jornada de maturidade, Opus.**  \n  *Aprendizado:* a página pode provar que a Dataceler não entrega apenas automação isolada, mas uma operação repetível e melhorável.\n\n## Experimento para a Dataceler\n\n**Hipótese:** um hero que comece com **“Quais oportunidades exigem ação hoje?”** e mostre a execução em três fases converterá melhor do que uma abertura sobre “IA para imobiliárias”.\n\nA demonstração deve apresentar:\n1. o lead e o sinal de prioridade;\n2. a decisão do funcionário digital, com regra e corretor responsável;\n3. a ação registrada, prazo de retorno e possibilidade de supervisão.\n\n**CTA sugerido:** *“Veja os próximos atendimentos da sua operação.”*\n\n## Swipe File: 0 sites gravados\n\nNão gravei no Swipe File: Permission denied ao executar `/root/.hermes/scripts/run-dataceler-swipe-file.sh /tmp/sites.json`. Os sites do dia estão só aqui no Telegram.",
+      "last_error": "## 5 referências de hoje\n\n1. **[Attio](https://attio.com/)**\n   - Visualmente forte porque transforma o CRM em uma cena operacional: contexto, pedido do gestor, ações executadas e registro atualizado.\n   - Estudar: hero com interface em escala; conversa ligada a ações reais; listas e tarefas que tornam a prioridade legível.\n   - *Aplicação Dataceler:* mostrar um lead imobiliário sendo priorizado, encaminhado e registrado sem separar decisão de execução.\n\n2. **[Sierra](https://sierra.ai/product)**\n   - Visualmente forte porque equilibra vídeos de produto, capacidades concretas e argumentos de controle para vender uma solução sofisticada.\n   - Estudar: blocos de capacidade orientados ao resultado; demonstrações curtas; contraste entre autonomia, visibilidade e evolução.\n   - *Aplicação Dataceler:* apresentar atendimento em WhatsApp, CRM e canais de captação como uma única operação, com supervisão explícita.\n\n3. **[Harvey](https://harvey.ai/platform)**\n   - Visualmente forte porque organiza uma plataforma complexa em módulos de trabalho, sem perder a percepção de rigor e confiança.\n   - Estudar: arquitetura de produtos por tarefa; linguagem de precisão e revisão; integração de segurança e governança à narrativa.\n   - *Ressalva:* o tom jurídico é mais sóbrio que o ideal para imobiliárias; adaptar a clareza estrutural, não a estética institucional inteira.\n   - *Aplicação Dataceler:* dividir a proposta em captação, qualificação, atendimento, CRM e supervisão, conectados por um fluxo único.\n\n4. **[Decagon](https://decagon.ai/)**\n   - Visualmente forte porque faz a promessa ficar tangível com diálogos curtos, resultados mensuráveis e um ciclo de construir, otimizar e escalar.\n   - Estudar: exemplos de conversa no hero; métricas como prova distribuída; progressão visual do ciclo operacional.\n   - *Aplicação Dataceler:* abrir com mensagens reais de compradores e evidenciar como o funcionário digital responde, decide e aprende dentro de regras.\n\n5. **[Unify](https://www.unifygtm.com/)**\n   - Visualmente forte porque começa com pedidos operacionais reais e mostra entregas antes de explicar a tecnologia.\n   - Estudar: comandos específicos no hero; casos de uso em cartões; transição de sinal, pesquisa e ação em uma mesma jornada.\n   - *Aplicação Dataceler:* abrir a página com uma pergunta de gestor, como “quais leads exigem ação agora?”, seguida pela fila priorizada e pelos encaminhamentos.\n\n## O que elas têm em comum\n\n- Começam pelo trabalho que precisa acontecer, não pela tecnologia.\n- Usam interfaces e fluxos como evidência da promessa.\n- Tornam autonomia, regras e controle visíveis.\n- Conectam sinais de contexto a uma ação mensurável.\n- Estruturam ofertas complexas em jornadas simples de entender.\n\n## Pontos fortes em destaque\n\n- **Pedido que vira execução, Attio e Unify.**  \n  *Aprendizado:* o hero da Dataceler deve mostrar uma solicitação real do gestor se transformando em tarefas, responsáveis e registros.\n\n- **Autonomia com visibilidade, Sierra e Decagon.**  \n  *Aprendizado:* explicar o que o funcionário digital faz sozinho, o que valida e quando escala aumenta confiança comercial.\n\n- **Arquitetura modular, Harvey.**  \n  *Aprendizado:* organizar a página por blocos operacionais reduz complexidade sem simplificar demais a oferta.\n\n- **Métrica como prova contextual, Decagon.**  \n  *Aprendizado:* distribuir indicadores ao longo dos casos de uso é mais convincente do que concentrá-los em uma faixa genérica de logos.\n\n## Experimento para a Dataceler\n\n**Hipótese:** uma abertura que mostre um gestor perguntando **“Quais oportunidades precisam de retorno hoje?”**, seguida de uma tela com prioridade, justificativa, corretor designado e status no CRM, gerará mais pedidos de demonstração do que um hero genérico sobre IA para imobiliárias.\n\nA cena deve mostrar:\n1. sinal de urgência ou intenção do lead;\n2. decisão baseada em regra e contexto;\n3. ação enviada ao responsável, com prazo e registro de acompanhamento.\n\n**CTA sugerido:** *“Veja a fila de oportunidades da sua operação.”*\n\n## Swipe File: 0 sites gravados\n\nNão gravei no Swipe File: Permission denied ao executar `/root/.hermes/scripts/run-dataceler-swipe-file.sh /tmp/sites.json`. Os sites do dia estão só aqui no Telegram.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "failure_streak": 5,
+      "failure_streak": 6,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -561,13 +561,13 @@
       "attach_to_session": true,
       "failure_deliver": "local",
       "last_dispatch": {
-        "scheduled_at": "2026-12-03T11:00:00+00:00",
-        "dispatched_at": "2026-12-03T11:00:35.819178+00:00",
+        "scheduled_at": "2026-12-04T11:00:00+00:00",
+        "dispatched_at": "2026-12-04T11:00:35.823828+00:00",
         "lateness_seconds": 35.8,
         "kind": "on_time"
       },
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-04T06:15:37.562719+00:00"
+  "updated_at": "2026-12-05T06:15:36.858091+00:00"
 }
